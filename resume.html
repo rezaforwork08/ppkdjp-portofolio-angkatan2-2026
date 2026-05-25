@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Resume & Experience | LUMINOUS Engineering</title>
+    <!-- Google Fonts & Icons -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <!-- Centralized Compiled Tailwind CSS v4 -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body
+    class="bg-background text-on-background font-body-md overflow-x-hidden selection:bg-primary-fixed selection:text-on-primary-fixed">
+    <!-- Scroll Progress Indicator -->
+    <div class="fixed top-0 left-0 h-[2px] bg-primary z-[100] transition-all duration-150" id="scroll-progress"
+        style="width: 0%"></div>
+
+    <!-- TopAppBar -->
+    <header
+        class="fixed top-0 w-full bg-surface/70 dark:bg-on-background/70 backdrop-blur-xl z-50 border-b border-outline-variant/20 shadow-sm transition-all duration-300 ease-in-out">
+        <div
+            class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto w-full">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary dark:text-primary-fixed"
+                    style="font-variation-settings: 'FILL' 1;">terminal</span>
+                <span
+                    class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-primary dark:text-primary-fixed">LUMINOUS</span>
+            </div>
+            <nav class="hidden md:flex gap-8 items-center">
+                <a class="font-label-md text-label-md" href="index.html">Home</a>
+                <a class="font-label-md text-label-md" href="about.html">About</a>
+                <a class="font-label-md text-label-md" href="services.html">Services</a>
+                <a class="font-label-md text-label-md" href="portfolio.html">Portfolio</a>
+                <a class="font-label-md text-label-md" href="resume.html">Resume</a>
+                <a class="font-label-md text-label-md" href="contact.html">Contact</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <button
+                    class="material-symbols-outlined p-2 hover:bg-secondary-container/30 dark:hover:bg-primary-container/30 rounded-lg transition-all text-primary dark:text-primary-fixed"
+                    data-theme-toggle="">
+                    dark_mode
+                </button>
+                <button class="md:hidden p-2 text-primary dark:text-primary-fixed" id="mobile-menu-btn">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Navigation Drawer -->
+        <div class="hidden md:hidden bg-surface/95 dark:bg-on-background/95 border-b border-outline-variant/20 px-margin-mobile py-4 space-y-4"
+            id="mobile-menu-drawer">
+            <a class="block font-label-md text-label-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed"
+                href="index.html">Home</a>
+            <a class="block font-label-md text-label-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed"
+                href="about.html">About</a>
+            <a class="block font-label-md text-label-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed"
+                href="services.html">Services</a>
+            <a class="block font-label-md text-label-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed"
+                href="portfolio.html">Portfolio</a>
+            <a class="block font-label-md text-label-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed"
+                href="resume.html">Resume</a>
+            <a class="block font-label-md text-label-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed"
+                href="contact.html">Contact</a>
+        </div>
+    </header>
+
+    <main
+        class="pt-44 md:pt-52 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop animate-fade-up">
+        <!-- Aura Blurs for Atmosphere -->
+        <div class="aura-blur top-[-100px] right-[-200px]"></div>
+        <div class="aura-blur bottom-[-100px] left-[-200px]"></div>
+
+        <!-- Hero Section & Download CTA -->
+        <section class="flex flex-col md:flex-row justify-between items-end mb-section-gap gap-gutter">
+            <div class="max-w-2xl">
+                <h1
+                    class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary dark:text-primary-fixed mb-4">
+                    Engineering Career Narrative</h1>
+                <p class="font-body-lg text-body-lg text-primary dark:text-primary-fixed-dim">A curated overview of
+                    my professional trajectory, technical competencies, and the academic foundations that drive my
+                    architectural decisions.</p>
+            </div>
+            <a class="flex items-center gap-3 bg-primary text-on-primary dark:bg-primary-fixed dark:text-on-primary-fixed px-8 py-4 rounded-xl font-label-md text-label-md hover:shadow-lg transition-all transform hover:-translate-y-1"
+                href="#">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">download</span>
+                DOWNLOAD FULL CV
+            </a>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- Left Column: Experience Timeline -->
+            <div class="lg:col-span-7">
+                <h2
+                    class="font-headline-md text-headline-md text-primary dark:text-primary-fixed mb-10 flex items-center gap-4">
+                    <span class="material-symbols-outlined text-4xl">work</span>
+                    Professional Experience
+                </h2>
+                <div class="relative pl-10 timeline-line space-y-16">
+                    <!-- Job 1 -->
+                    <div class="relative">
+                        <div
+                            class="absolute -left-[47px] top-1 w-4 h-4 rounded-full bg-primary border-4 border-surface ring-4 ring-secondary-container/50">
+                        </div>
+                        <div class="glass-card p-8 rounded-xl transition-all hover:translate-x-2">
+                            <div class="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
+                                <h3 class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed">
+                                    Senior Software Architect</h3>
+                                <span
+                                    class="px-4 py-1 bg-secondary-container dark:bg-primary-container/40 text-on-secondary-container dark:text-primary-fixed-dim rounded-full text-label-md font-label-md">2023
+                                    — Present</span>
+                            </div>
+                            <div
+                                class="text-primary/90 dark:text-primary-fixed font-headline-sm text-lg mb-6 flex items-center gap-2">
+                                <span
+                                    class="material-symbols-outlined text-primary dark:text-primary-fixed-dim">apartment</span>
+                                NexaCore Systems
+                            </div>
+                            <ul
+                                class="space-y-4 text-primary/80 dark:text-primary-fixed-dim font-body-md text-body-md font-normal">
+                                <li class="flex gap-3">
+                                    <span
+                                        class="material-symbols-outlined text-primary dark:text-primary-fixed shrink-0">check_circle</span>
+                                    <span>Spearheaded the migration of legacy monolithic architecture to a
+                                        high-performance microservices mesh, improving system uptime to 99.99%.</span>
+                                </li>
+                                <li class="flex gap-3">
+                                    <span
+                                        class="material-symbols-outlined text-primary dark:text-primary-fixed shrink-0">check_circle</span>
+                                    <span>Directed a cross-functional team of 12 engineers across 3 time zones,
+                                        implementing agile refinements that increased sprint velocity by 25%.</span>
+                                </li>
+                                <li class="flex gap-3">
+                                    <span
+                                        class="material-symbols-outlined text-primary dark:text-primary-fixed shrink-0">check_circle</span>
+                                    <span>Authored the company-wide engineering handbook, standardizing CI/CD pipelines
+                                        and security protocols.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Job 2 -->
+                    <div class="relative">
+                        <div
+                            class="absolute -left-[47px] top-1 w-4 h-4 rounded-full bg-primary-container dark:bg-primary border-4 border-surface">
+                        </div>
+                        <div class="glass-card p-8 rounded-xl transition-all hover:translate-x-2">
+                            <div class="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
+                                <h3 class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed">Full
+                                    Stack Developer</h3>
+                                <span
+                                    class="px-4 py-1 bg-surface-container-high dark:bg-primary-container/40 text-secondary dark:text-primary-fixed-dim rounded-full text-label-md font-label-md">2020
+                                    — 2023</span>
+                            </div>
+                            <div
+                                class="text-primary/90 dark:text-primary-fixed font-headline-sm text-lg mb-6 flex items-center gap-2">
+                                <span
+                                    class="material-symbols-outlined text-primary dark:text-primary-fixed-dim">rocket_launch</span>
+                                OrbitStream Labs
+                            </div>
+                            <ul
+                                class="space-y-4 text-primary/80 dark:text-primary-fixed-dim font-body-md text-body-md font-normal">
+                                <li class="flex gap-3">
+                                    <span
+                                        class="material-symbols-outlined text-primary dark:text-primary-fixed shrink-0">check_circle</span>
+                                    <span>Engineered a real-time analytics dashboard using React and WebSockets,
+                                        handling over 1M events per minute.</span>
+                                </li>
+                                <li class="flex gap-3">
+                                    <span
+                                        class="material-symbols-outlined text-primary dark:text-primary-fixed shrink-0">check_circle</span>
+                                    <span>Reduced API latency by 40% through strategic implementation of Redis caching
+                                        layers and PostgreSQL query optimization.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Job 3 -->
+                    <div class="relative">
+                        <div
+                            class="absolute -left-[47px] top-1 w-4 h-4 rounded-full bg-primary-container dark:bg-primary border-4 border-surface">
+                        </div>
+                        <div class="glass-card p-8 rounded-xl transition-all hover:translate-x-2">
+                            <div class="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
+                                <h3 class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed">
+                                    Junior Software Engineer</h3>
+                                <span
+                                    class="px-4 py-1 bg-surface-container-high dark:bg-primary-container/40 text-secondary dark:text-primary-fixed-dim rounded-full text-label-md font-label-md">2018
+                                    — 2020</span>
+                            </div>
+                            <div
+                                class="text-primary/90 dark:text-primary-fixed font-headline-sm text-lg mb-6 flex items-center gap-2">
+                                <span
+                                    class="material-symbols-outlined text-primary dark:text-primary-fixed-dim">terminal</span>
+                                Binary Bridge Inc.
+                            </div>
+                            <p
+                                class="text-primary/80 dark:text-primary-fixed-dim font-body-md text-body-md leading-relaxed font-normal">
+                                Developed and maintained core internal tools, focusing on automated testing and UI/UX
+                                consistency across enterprise software suites.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Skills, Education, Certs -->
+            <div class="lg:col-span-5 space-y-16">
+                <!-- Technical Expertise -->
+                <section id="technical-stack">
+                    <h2 class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed mb-6">Technical
+                        Stack</h2>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span
+                                    class="font-label-md text-label-md text-primary dark:text-primary-fixed">Architecture
+                                    & Backend</span>
+                                <span class="text-label-md text-primary/80 dark:text-primary-fixed-dim">95%</span>
+                            </div>
+                            <div
+                                class="h-1.5 w-full bg-surface-container-high dark:bg-primary-container/30 rounded-full overflow-hidden">
+                                <div class="h-full bg-primary dark:bg-primary-fixed rounded-full transition-all duration-1000"
+                                    style="width: 95%"></div>
+                            </div>
+                            <div class="flex flex-wrap gap-2 mt-3">
+                                <span
+                                    class="px-3 py-1 bg-secondary-container/50 dark:bg-primary-container/30 text-on-secondary-container dark:text-primary-fixed-dim rounded-full text-[12px] font-bold">Node.js</span>
+                                <span
+                                    class="px-3 py-1 bg-secondary-container/50 dark:bg-primary-container/30 text-on-secondary-container dark:text-primary-fixed-dim rounded-full text-[12px] font-bold">Go</span>
+                                <span
+                                    class="px-3 py-1 bg-secondary-container/50 dark:bg-primary-container/30 text-on-secondary-container dark:text-primary-fixed-dim rounded-full text-[12px] font-bold">AWS</span>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-label-md text-label-md text-primary dark:text-primary-fixed">Frontend
+                                    Engineering</span>
+                                <span class="text-label-md text-primary/80 dark:text-primary-fixed-dim">88%</span>
+                            </div>
+                            <div
+                                class="h-1.5 w-full bg-surface-container-high dark:bg-primary-container/30 rounded-full overflow-hidden">
+                                <div class="h-full bg-primary dark:bg-primary-fixed rounded-full transition-all duration-1000"
+                                    style="width: 88%"></div>
+                            </div>
+                            <div class="flex flex-wrap gap-2 mt-3">
+                                <span
+                                    class="px-3 py-1 bg-secondary-container/50 dark:bg-primary-container/30 text-on-secondary-container dark:text-primary-fixed-dim rounded-full text-[12px] font-bold">React</span>
+                                <span
+                                    class="px-3 py-1 bg-secondary-container/50 dark:bg-primary-container/30 text-on-secondary-container dark:text-primary-fixed-dim rounded-full text-[12px] font-bold">TypeScript</span>
+                                <span
+                                    class="px-3 py-1 bg-secondary-container/50 dark:bg-primary-container/30 text-on-secondary-container dark:text-primary-fixed-dim rounded-full text-[12px] font-bold">Tailwind</span>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-label-md text-label-md text-primary dark:text-primary-fixed">Data &
+                                    DevOps</span>
+                                <span class="text-label-md text-primary/80 dark:text-primary-fixed-dim">82%</span>
+                            </div>
+                            <div
+                                class="h-1.5 w-full bg-surface-container-high dark:bg-primary-container/30 rounded-full overflow-hidden">
+                                <div class="h-full bg-primary dark:bg-primary-fixed rounded-full transition-all duration-1000"
+                                    style="width: 82%"></div>
+                            </div>
+                            <div class="flex flex-wrap gap-2 mt-3">
+                                <span
+                                    class="px-3 py-1 bg-secondary-container/50 dark:bg-primary-container/30 text-on-secondary-container dark:text-primary-fixed-dim rounded-full text-[12px] font-bold">Kubernetes</span>
+                                <span
+                                    class="px-3 py-1 bg-secondary-container/50 dark:bg-primary-container/30 text-on-secondary-container dark:text-primary-fixed-dim rounded-full text-[12px] font-bold">PostgreSQL</span>
+                                <span
+                                    class="px-3 py-1 bg-secondary-container/50 dark:bg-primary-container/30 text-on-secondary-container dark:text-primary-fixed-dim rounded-full text-[12px] font-bold">Terraform</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Education -->
+                <section>
+                    <h2 class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed mb-6">Education
+                    </h2>
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-secondary-container dark:bg-primary-container/30 flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-primary dark:text-primary-fixed"
+                                    style="font-variation-settings: 'FILL' 1;">school</span>
+                            </div>
+                            <div>
+                                <h4 class="font-label-md text-label-md text-primary dark:text-primary-fixed">M.Sc. in
+                                    Distributed Systems</h4>
+                                <p class="text-primary/80 dark:text-primary-fixed-dim text-sm">Stanford University |
+                                    2016 — 2018</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-surface-container-high dark:bg-primary-container/30 flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-secondary dark:text-primary-fixed-dim"
+                                    style="font-variation-settings: 'FILL' 1;">school</span>
+                            </div>
+                            <div>
+                                <h4 class="font-label-md text-label-md text-primary dark:text-primary-fixed">B.Sc. in
+                                    Computer Science</h4>
+                                <p class="text-primary/80 dark:text-primary-fixed-dim text-sm">MIT | 2012 — 2016</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Certifications -->
+                <section>
+                    <h2 class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed mb-6">
+                        Certifications</h2>
+                    <div class="grid grid-cols-1 gap-4">
+                        <div
+                            class="glass-card p-4 rounded-xl flex items-center justify-between group hover:border-primary">
+                            <div class="flex items-center gap-3">
+                                <span
+                                    class="material-symbols-outlined text-tertiary-container dark:text-tertiary-fixed-dim">verified</span>
+                                <span class="font-label-md text-label-md text-primary dark:text-primary-fixed">AWS
+                                    Solutions Architect</span>
+                            </div>
+                            <span
+                                class="material-symbols-outlined text-secondary dark:text-secondary-fixed-dim opacity-0 group-hover:opacity-100 transition-opacity">open_in_new</span>
+                        </div>
+                        <div
+                            class="glass-card p-4 rounded-xl flex items-center justify-between group hover:border-primary">
+                            <div class="flex items-center gap-3">
+                                <span
+                                    class="material-symbols-outlined text-tertiary-container dark:text-tertiary-fixed-dim">verified</span>
+                                <span class="font-label-md text-label-md text-primary dark:text-primary-fixed">Google
+                                    Professional Cloud Dev</span>
+                            </div>
+                            <span
+                                class="material-symbols-outlined text-secondary dark:text-secondary-fixed-dim opacity-0 group-hover:opacity-100 transition-opacity">open_in_new</span>
+                        </div>
+                        <div
+                            class="glass-card p-4 rounded-xl flex items-center justify-between group hover:border-primary">
+                            <div class="flex items-center gap-3">
+                                <span
+                                    class="material-symbols-outlined text-tertiary-container dark:text-tertiary-fixed-dim">verified</span>
+                                <span class="font-label-md text-label-md text-primary dark:text-primary-fixed">CKAD
+                                    Kubernetes Certified</span>
+                            </div>
+                            <span
+                                class="material-symbols-outlined text-secondary dark:text-secondary-fixed-dim opacity-0 group-hover:opacity-100 transition-opacity">open_in_new</span>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <!-- Featured Achievement Card (Asymmetric Layout) -->
+        <section class="mt-section-gap mb-section-gap">
+            <div
+                class="relative rounded-[2rem] overflow-hidden bg-primary dark:bg-primary-container/20 text-on-primary p-10 md:p-20">
+                <div class="absolute inset-0 opacity-20"
+                    style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;">
+                </div>
+                <div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+                    <div>
+                        <span
+                            class="inline-block px-4 py-1 border border-on-primary/30 rounded-full text-xs font-bold tracking-widest uppercase mb-6">Key
+                            Achievement 2025</span>
+                        <h2
+                            class="font-display-lg text-display-lg-mobile md:text-headline-md mb-6 leading-tight text-white">
+                            Architected the World's Fastest Financial Micro-Messaging Protocol</h2>
+                        <p class="font-body-lg text-on-primary/80 mb-8 font-normal">Developed a proprietary binary
+                            serialization format that reduced latency by 60% compared to standard Protobuf
+                            implementations, adopted by 4 Fortune 500 banks.</p>
+                        <div class="flex gap-8">
+                            <div>
+                                <div class="text-3xl font-bold mb-1">60%</div>
+                                <div class="text-xs uppercase tracking-tighter opacity-60">Latency Drop</div>
+                            </div>
+                            <div>
+                                <div class="text-3xl font-bold mb-1">$4M+</div>
+                                <div class="text-xs uppercase tracking-tighter opacity-60">Ops Savings</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hidden lg:block relative">
+                        <img alt="Data Visualization Architecture"
+                            class="rounded-2xl shadow-2xl transform rotate-3 hover:rotate-0 transition-transform duration-500"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpL8Opuufank_zWJitu3bnjEOc12wMhzpeCuvUdbaK25xlHwEz0dXRBvNsPi7krXC0icZRMkAXj53KZhKyAtu2M0xkdUiFu6lWFd1Saw4ikuqueD1EEXU_5r6LH_XA_Vv26L5bARLTHk4iW_JDDNWnDTsesco0V_x0HmdZkEViZzz8jex_1UxJ7X3gz_l2-Jt9yQg3YqRKAl6MBVnXyn_E_oiRzlFouQS3LquBSLrufgY05GQaTy6xLyoZP3mNo2qjXKv8Oae0ArQ" />
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-lowest dark:bg-on-background py-section-gap border-t border-outline-variant/10">
+        <div
+            class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-gutter">
+            <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary dark:text-primary-fixed text-2xl">terminal</span>
+                <span class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed">LUMINOUS</span>
+            </div>
+            <nav class="flex flex-wrap justify-center gap-8">
+                <a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed underline decoration-2 underline-offset-4 transition-opacity"
+                    href="index.html">Home</a>
+                <a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed underline decoration-2 underline-offset-4 transition-opacity"
+                    href="about.html">About</a>
+                <a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed underline decoration-2 underline-offset-4 transition-opacity"
+                    href="resume.html">Resume</a>
+                <a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed underline decoration-2 underline-offset-4 transition-opacity"
+                    href="services.html">Services</a>
+                <a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed underline decoration-2 underline-offset-4 transition-opacity"
+                    href="portfolio.html">Portfolio</a>
+                <a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed underline decoration-2 underline-offset-4 transition-opacity"
+                    href="contact.html">Contact</a>
+            </nav>
+            <p class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim">© 2026 Luminous
+                Engineering. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Shared Micro-interactions & Logic -->
+    <script src="assets/js/main.js"></script>
+
+    <!-- Local Skill Bar Animation trigger -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.2
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const bars = entry.target.querySelectorAll('.h-full.bg-primary');
+                        bars.forEach(bar => {
+                            const targetWidth = bar.getAttribute('data-width') || bar.style.width;
+                            bar.style.width = '0';
+                            setTimeout(() => {
+                                bar.style.transition = 'width 1.5s cubic-bezier(0.65, 0, 0.35, 1)';
+                                bar.style.width = targetWidth;
+                            }, 100);
+                        });
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const technicalStackSection = document.getElementById('technical-stack');
+            if (technicalStackSection) {
+                // Save original style widths
+                technicalStackSection.querySelectorAll('.h-full.bg-primary').forEach(bar => {
+                    bar.setAttribute('data-width', bar.style.width);
+                });
+                observer.observe(technicalStackSection);
+            }
+        });
+    </script>
+</body>
+
+</html>

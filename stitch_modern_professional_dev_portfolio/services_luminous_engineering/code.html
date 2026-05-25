@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services | LUMINOUS Engineering</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#bac9d3",
+                    "on-background": "#1b1c1d",
+                    "tertiary-fixed-dim": "#e3c19b",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#43474c",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#fbf9fa",
+                    "surface-container-high": "#e9e8e9",
+                    "surface-tint": "#4e6073",
+                    "surface-variant": "#e4e2e3",
+                    "secondary-container": "#d3e2ed",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-highest": "#e4e2e3",
+                    "surface": "#fbf9fa",
+                    "outline": "#74777d",
+                    "on-secondary-fixed-variant": "#3b4951",
+                    "on-surface": "#1b1c1d",
+                    "primary-container": "#2c3e50",
+                    "on-tertiary-container": "#c1a17d",
+                    "surface-container-low": "#f5f3f4",
+                    "outline-variant": "#c4c6cd",
+                    "primary": "#162839",
+                    "secondary-fixed": "#d6e5ef",
+                    "inverse-primary": "#b5c8df",
+                    "tertiary": "#362308",
+                    "error": "#ba1a1a",
+                    "secondary": "#526069",
+                    "on-tertiary-fixed-variant": "#5a4225",
+                    "inverse-surface": "#303032",
+                    "on-secondary-fixed": "#0f1d25",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#ffddb7",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#4e381c",
+                    "on-secondary-container": "#56656e",
+                    "surface-container": "#efedef",
+                    "primary-fixed": "#d1e4fb",
+                    "surface-dim": "#dbd9db",
+                    "primary-fixed-dim": "#b5c8df",
+                    "on-primary-container": "#96a9be",
+                    "error-container": "#ffdad6",
+                    "on-secondary": "#ffffff",
+                    "inverse-on-surface": "#f2f0f2",
+                    "background": "#fbf9fa",
+                    "on-primary-fixed": "#091d2e",
+                    "on-primary-fixed-variant": "#36485b",
+                    "on-tertiary-fixed": "#291802"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "section-gap": "120px",
+                    "container-max": "1280px",
+                    "gutter": "24px",
+                    "margin-desktop": "64px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "body-md": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "headline-sm": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "display-lg-mobile": ["Plus Jakarta Sans"],
+                    "label-md": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0px 20px 40px rgba(44, 62, 80, 0.04);
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0px 30px 60px rgba(44, 62, 80, 0.08);
+        }
+        .aura-blur {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(227, 242, 253, 0.5) 0%, rgba(227, 242, 253, 0) 70%);
+            z-index: -1;
+            filter: blur(40px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body-md text-on-background antialiased overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full bg-surface/70 backdrop-blur-xl border-b border-outline-variant/20 shadow-sm z-50">
+<nav class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto w-full">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-3xl">terminal</span>
+<span class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter">LUMINOUS</span>
+</div>
+<div class="hidden md:flex items-center gap-8 font-label-md text-label-md">
+<a class="text-secondary hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-secondary hover:text-primary transition-colors" href="#">About</a>
+<a class="text-primary border-b-2 border-primary pb-1" href="#">Services</a>
+<a class="text-secondary hover:text-primary transition-colors" href="#">Portfolio</a>
+<a class="text-secondary hover:text-primary transition-colors" href="#">Resume</a>
+<a class="text-secondary hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-secondary-container/30 rounded-lg transition-all">
+<span class="material-symbols-outlined text-primary">dark_mode</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="relative px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto mb-section-gap overflow-visible">
+<div class="aura-blur -top-40 -left-40"></div>
+<div class="max-w-3xl">
+<span class="font-label-md text-label-md text-primary tracking-widest bg-secondary-fixed px-3 py-1 rounded-full inline-block mb-6">EXPERT SOLUTIONS</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">Engineering robust digital experiences.</h1>
+<p class="font-body-lg text-body-lg text-secondary mb-8">Building scalable, performant, and high-quality software solutions tailored to the needs of modern high-growth tech firms.</p>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto mb-section-gap relative">
+<div class="aura-blur bottom-0 -right-40"></div>
+<!-- Bento-style Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Web Development -->
+<div class="md:col-span-8 glass-card rounded-xl p-8 md:p-12 flex flex-col md:flex-row gap-8 items-start">
+<div class="w-16 h-16 shrink-0 bg-primary-container rounded-xl flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-4xl">code</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Web Development</h3>
+<p class="font-body-md text-body-md text-secondary mb-6">Crafting high-performance, responsive web applications using React, Next.js, and TypeScript. We focus on speed, accessibility, and SEO-friendly architectures that scale effortlessly.</p>
+<div class="flex flex-wrap gap-2">
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-md text-xs px-3 py-1 rounded-full">React</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-md text-xs px-3 py-1 rounded-full">Tailwind CSS</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-md text-xs px-3 py-1 rounded-full">Performance Optimization</span>
+</div>
+</div>
+</div>
+<!-- UI/UX Integration -->
+<div class="md:col-span-4 glass-card rounded-xl p-8 flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 bg-secondary-container rounded-lg flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-2xl">grid_view</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">UI/UX Integration</h3>
+<p class="font-body-md text-body-md text-secondary">Bridging the gap between sophisticated design and technical implementation with pixel-perfect precision and smooth animations.</p>
+</div>
+<div class="mt-8">
+<img alt="UI Design details" class="rounded-lg w-full h-32 object-cover" data-alt="A macro close-up of a sophisticated user interface dashboard with semi-transparent glass elements and soft shadows. The lighting is crisp and natural, highlighting the clean typography and soft blue accent colors of a high-end SaaS application. The aesthetic is professional, minimalist, and technologically advanced." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzqfUJ76OUKTQanXM3caHuXR4QkliXsNJa6Zk6scgBz1fGD3Ks-3aD_1vW7qaY1UKTD60jOb_b9-uBaeWM17kS1FmgQY1EWlRycPTI3MtYfx0KjSnBZmOOnoWAxyfgsMSazTxoQomz1G0VKy0g0sAWgf0L-A7GAbLaxGs7NP1GOdUSNstvCL3pApD_ksc38Iue8Q3wIFwfxEB0xS3tDQv3NHxGuNbiBA0SvVECSk1J2sDIS64I5S9SWrE9-5x131YaqlzO_4bQyJM"/>
+</div>
+</div>
+<!-- Backend API -->
+<div class="md:col-span-4 glass-card rounded-xl p-8">
+<div class="w-12 h-12 bg-tertiary-container rounded-lg flex items-center justify-center text-tertiary-fixed-dim mb-6">
+<span class="material-symbols-outlined text-2xl">api</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Backend API</h3>
+<p class="font-body-md text-body-md text-secondary mb-4">Architecting secure, lightning-fast RESTful and GraphQL APIs using Node.js and Go. Built for resilience and high concurrency.</p>
+<ul class="space-y-2">
+<li class="flex items-center gap-2 text-label-md text-primary">
+<span class="material-symbols-outlined text-sm">check_circle</span> Microservices
+                        </li>
+<li class="flex items-center gap-2 text-label-md text-primary">
+<span class="material-symbols-outlined text-sm">check_circle</span> Auth0 &amp; JWT
+                        </li>
+</ul>
+</div>
+<!-- Database Design -->
+<div class="md:col-span-4 glass-card rounded-xl p-8">
+<div class="w-12 h-12 bg-primary-container rounded-lg flex items-center justify-center text-on-primary mb-6">
+<span class="material-symbols-outlined text-2xl">database</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Database Design</h3>
+<p class="font-body-md text-body-md text-secondary">Structured for integrity and speed. Expert in PostgreSQL and MongoDB schema optimization and query performance tuning.</p>
+</div>
+<!-- System Architecture -->
+<div class="md:col-span-4 glass-card rounded-xl p-8 bg-primary text-on-primary">
+<div class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center text-white mb-6">
+<span class="material-symbols-outlined text-2xl">hub</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-3">System Architecture</h3>
+<p class="font-body-md text-body-md opacity-80">Holistic infrastructure planning using AWS and Docker. We ensure your application is built on a foundation of reliability and scale.</p>
+<button class="mt-6 flex items-center gap-2 font-label-md text-label-md hover:gap-4 transition-all">
+                        LEARN MORE <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Differentiating Section: Soft Pastel Blue -->
+<section class="bg-secondary-fixed/30 py-section-gap overflow-hidden">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Our Engineering Philosophy</h2>
+<p class="font-body-lg text-body-lg text-secondary mb-6">We believe that software is an architectural endeavor. Beyond just code, we build sustainable systems that grow with your business objectives.</p>
+<div class="space-y-6">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary p-2 bg-white rounded-full h-fit">verified_user</span>
+<div>
+<h4 class="font-label-md text-primary mb-1">Security First</h4>
+<p class="font-body-md text-body-md text-secondary">Encryption and secure-by-design principles are at the core of every deployment.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary p-2 bg-white rounded-full h-fit">speed</span>
+<div>
+<h4 class="font-label-md text-primary mb-1">Performance Minded</h4>
+<p class="font-body-md text-body-md text-secondary">Optimizing every millisecond of the critical rendering path and database I/O.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary-container rounded-2xl blur opacity-10 group-hover:opacity-20 transition-opacity"></div>
+<img alt="Engineering process documentation" class="relative rounded-2xl shadow-xl w-full aspect-video object-cover" data-alt="A cinematic, high-angle shot of a minimalist, modern engineering office with clean lines and warm ambient lighting. A high-resolution monitor displays complex software architecture diagrams and source code in a dark-themed editor. The surrounding environment is bright and airy with soft blue accents, embodying a sense of focused, elite professional collaboration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8ikzJtG1D2YveeEYbUSp2FFi2iqfR2cHQ6eGklIReyY81nWM91yAfDep7y_zHl-Y-WxIpiFmMMgCEIaihp99tWSAuD-QYZRFD8z6ntDMnzVJ2qPa3zldpky-euj8beeWUadM13BqIcGMy6AMkczVwuMBSrXf-raYqnlgkohMAMYXxbUiCGk4Fuc8swDxwNpYrp8MXNjVs7JE5JmEJC06CxNffyvIdL2TSV2C8CbEIfNEdGTPN4bHlmz9qYD6yksi_wo506EwWXiA"/>
+</div>
+</div>
+</section>
+<!-- Simple Call to Action -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-section-gap text-center">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">Ready to build?</h2>
+<p class="font-body-lg text-body-lg text-secondary mb-10 max-w-2xl mx-auto">Let's discuss how Luminous Engineering can help elevate your technical roadmap.</p>
+<button class="bg-primary-container text-on-primary px-10 py-5 rounded-xl font-label-md text-label-md hover:bg-primary transition-all hover:scale-105 active:scale-95 shadow-lg">
+                GET STARTED NOW
+            </button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-gutter">
+<div class="flex flex-col items-center md:items-start gap-4">
+<span class="font-headline-sm text-headline-sm text-primary">LUMINOUS</span>
+<p class="text-secondary font-body-md text-body-md max-w-xs text-center md:text-left">Architecting the future of software engineering with precision and style.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 font-body-md text-body-md">
+<a class="text-secondary hover:text-primary underline decoration-2 underline-offset-4 transition-opacity" href="#">Home</a>
+<a class="text-secondary hover:text-primary underline decoration-2 underline-offset-4 transition-opacity" href="#">About</a>
+<a class="text-primary font-bold transition-opacity" href="#">Services</a>
+<a class="text-secondary hover:text-primary underline decoration-2 underline-offset-4 transition-opacity" href="#">Portfolio</a>
+<a class="text-secondary hover:text-primary underline decoration-2 underline-offset-4 transition-opacity" href="#">Resume</a>
+<a class="text-secondary hover:text-primary underline decoration-2 underline-offset-4 transition-opacity" href="#">Contact</a>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mt-12 pt-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center gap-4 text-secondary font-body-md text-sm">
+<span>© 2026 Luminous Engineering. All rights reserved.</span>
+<div class="flex gap-6">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scroll reveal effect for cards
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(card);
+        });
+
+        // Sticky header background transition
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-md');
+                header.classList.remove('shadow-sm');
+            } else {
+                header.classList.add('shadow-sm');
+                header.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body></html>

@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUMINOUS | Resume &amp; Experience</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#bac9d3",
+                    "on-background": "#1b1c1d",
+                    "tertiary-fixed-dim": "#e3c19b",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#43474c",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#fbf9fa",
+                    "surface-container-high": "#e9e8e9",
+                    "surface-tint": "#4e6073",
+                    "surface-variant": "#e4e2e3",
+                    "secondary-container": "#d3e2ed",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-highest": "#e4e2e3",
+                    "surface": "#fbf9fa",
+                    "outline": "#74777d",
+                    "on-secondary-fixed-variant": "#3b4951",
+                    "on-surface": "#1b1c1d",
+                    "primary-container": "#2c3e50",
+                    "on-tertiary-container": "#c1a17d",
+                    "surface-container-low": "#f5f3f4",
+                    "outline-variant": "#c4c6cd",
+                    "primary": "#162839",
+                    "secondary-fixed": "#d6e5ef",
+                    "inverse-primary": "#b5c8df",
+                    "tertiary": "#362308",
+                    "error": "#ba1a1a",
+                    "secondary": "#526069",
+                    "on-tertiary-fixed-variant": "#5a4225",
+                    "inverse-surface": "#303032",
+                    "on-secondary-fixed": "#0f1d25",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#ffddb7",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#4e381c",
+                    "on-secondary-container": "#56656e",
+                    "surface-container": "#efedef",
+                    "primary-fixed": "#d1e4fb",
+                    "surface-dim": "#dbd9db",
+                    "primary-fixed-dim": "#b5c8df",
+                    "on-primary-container": "#96a9be",
+                    "error-container": "#ffdad6",
+                    "on-secondary": "#ffffff",
+                    "inverse-on-surface": "#f2f0f2",
+                    "background": "#fbf9fa",
+                    "on-primary-fixed": "#091d2e",
+                    "on-primary-fixed-variant": "#36485b",
+                    "on-tertiary-fixed": "#291802"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "section-gap": "120px",
+                    "container-max": "1280px",
+                    "gutter": "24px",
+                    "margin-desktop": "64px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "body-md": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "headline-sm": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "display-lg-mobile": ["Plus Jakarta Sans"],
+                    "label-md": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(227, 242, 253, 0.5);
+            box-shadow: 0px 20px 40px rgba(44, 62, 80, 0.04);
+        }
+        .aura-blur {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(227, 242, 253, 0.4) 0%, rgba(227, 242, 253, 0) 70%);
+            z-index: -1;
+            filter: blur(60px);
+        }
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, transparent, #162839 10%, #162839 90%, transparent);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- Aura Blurs for Atmosphere -->
+<div class="aura-blur top-[-100px] right-[-200px]"></div>
+<div class="aura-blur bottom-[-100px] left-[-200px]"></div>
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full bg-surface/70 backdrop-blur-xl border-b border-outline-variant/20 shadow-sm z-50">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto w-full">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">terminal</span>
+<span class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-primary">LUMINOUS</span>
+</div>
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors" href="#">About</a>
+<a class="font-label-md text-label-md text-primary border-b-2 border-primary pb-1" href="#">Resume</a>
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors" href="#">Portfolio</a>
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<button class="p-2 hover:bg-secondary-container/30 rounded-lg transition-all">
+<span class="material-symbols-outlined text-primary">dark_mode</span>
+</button>
+</div>
+</header>
+<main class="pt-[120px] max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Hero Section & Download CTA -->
+<section class="flex flex-col md:flex-row justify-between items-end mb-section-gap gap-gutter">
+<div class="max-w-2xl">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-4">Engineering Career Narrative</h1>
+<p class="font-body-lg text-body-lg text-secondary">A curated overview of my professional trajectory, technical competencies, and the academic foundations that drive my architectural decisions.</p>
+</div>
+<a class="flex items-center gap-3 bg-primary text-on-primary px-8 py-4 rounded-xl font-label-md text-label-md hover:bg-primary/90 transition-all transform hover:-translate-y-1 shadow-lg" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">download</span>
+                DOWNLOAD FULL CV
+            </a>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-section-gap">
+<!-- Left Column: Experience Timeline -->
+<div class="lg:col-span-8">
+<h2 class="font-headline-md text-headline-md text-primary mb-10 flex items-center gap-4">
+<span class="material-symbols-outlined text-4xl">work</span>
+                    Professional Experience
+                </h2>
+<div class="relative pl-10 timeline-line space-y-16">
+<!-- Job 1 -->
+<div class="relative">
+<div class="absolute -left-[45px] top-1 w-4 h-4 rounded-full bg-primary border-4 border-surface ring-4 ring-secondary-container/50"></div>
+<div class="glass-card p-8 rounded-xl transition-all hover:translate-x-2">
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Senior Software Architect</h3>
+<span class="px-4 py-1 bg-secondary-container text-on-secondary-container rounded-full text-label-md font-label-md">2023 — Present</span>
+</div>
+<div class="text-secondary font-headline-sm text-lg mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container">apartment</span>
+                                NexaCore Systems
+                            </div>
+<ul class="space-y-4 text-secondary font-body-md text-body-md">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary shrink-0">check_circle</span>
+<span>Spearheaded the migration of legacy monolithic architecture to a high-performance microservices mesh, improving system uptime to 99.99%.</span>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary shrink-0">check_circle</span>
+<span>Directed a cross-functional team of 12 engineers across 3 time zones, implementing agile refinements that increased sprint velocity by 25%.</span>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary shrink-0">check_circle</span>
+<span>Authored the company-wide engineering handbook, standardizing CI/CD pipelines and security protocols.</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Job 2 -->
+<div class="relative">
+<div class="absolute -left-[45px] top-1 w-4 h-4 rounded-full bg-primary-container border-4 border-surface"></div>
+<div class="glass-card p-8 rounded-xl transition-all hover:translate-x-2">
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Full Stack Developer</h3>
+<span class="px-4 py-1 bg-surface-container-high text-secondary rounded-full text-label-md font-label-md">2020 — 2023</span>
+</div>
+<div class="text-secondary font-headline-sm text-lg mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container">rocket_launch</span>
+                                OrbitStream Labs
+                            </div>
+<ul class="space-y-4 text-secondary font-body-md text-body-md">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary shrink-0">check_circle</span>
+<span>Engineered a real-time analytics dashboard using React and WebSockets, handling over 1M events per minute.</span>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary shrink-0">check_circle</span>
+<span>Reduced API latency by 40% through strategic implementation of Redis caching layers and PostgreSQL query optimization.</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Job 3 -->
+<div class="relative">
+<div class="absolute -left-[45px] top-1 w-4 h-4 rounded-full bg-primary-container border-4 border-surface"></div>
+<div class="glass-card p-8 rounded-xl transition-all hover:translate-x-2">
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Junior Software Engineer</h3>
+<span class="px-4 py-1 bg-surface-container-high text-secondary rounded-full text-label-md font-label-md">2018 — 2020</span>
+</div>
+<div class="text-secondary font-headline-sm text-lg mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container">terminal</span>
+                                Binary Bridge Inc.
+                            </div>
+<p class="text-secondary font-body-md text-body-md leading-relaxed">
+                                Developed and maintained core internal tools, focusing on automated testing and UI/UX consistency across enterprise software suites.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Skills, Education, Certs -->
+<div class="lg:col-span-4 space-y-16">
+<!-- Technical Expertise -->
+<section>
+<h2 class="font-headline-sm text-headline-sm text-primary mb-6">Technical Stack</h2>
+<div class="space-y-6">
+<div>
+<div class="flex justify-between items-center mb-2">
+<span class="font-label-md text-label-md text-primary">Architecture &amp; Backend</span>
+<span class="text-label-md text-secondary">95%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-1000" style="width: 95%"></div>
+</div>
+<div class="flex flex-wrap gap-2 mt-3">
+<span class="px-3 py-1 bg-secondary-container/50 text-on-secondary-container rounded-full text-[12px] font-bold">Node.js</span>
+<span class="px-3 py-1 bg-secondary-container/50 text-on-secondary-container rounded-full text-[12px] font-bold">Go</span>
+<span class="px-3 py-1 bg-secondary-container/50 text-on-secondary-container rounded-full text-[12px] font-bold">AWS</span>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-center mb-2">
+<span class="font-label-md text-label-md text-primary">Frontend Engineering</span>
+<span class="text-label-md text-secondary">88%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-1000" style="width: 88%"></div>
+</div>
+<div class="flex flex-wrap gap-2 mt-3">
+<span class="px-3 py-1 bg-secondary-container/50 text-on-secondary-container rounded-full text-[12px] font-bold">React</span>
+<span class="px-3 py-1 bg-secondary-container/50 text-on-secondary-container rounded-full text-[12px] font-bold">TypeScript</span>
+<span class="px-3 py-1 bg-secondary-container/50 text-on-secondary-container rounded-full text-[12px] font-bold">Tailwind</span>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-center mb-2">
+<span class="font-label-md text-label-md text-primary">Data &amp; DevOps</span>
+<span class="text-label-md text-secondary">82%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-1000" style="width: 82%"></div>
+</div>
+<div class="flex flex-wrap gap-2 mt-3">
+<span class="px-3 py-1 bg-secondary-container/50 text-on-secondary-container rounded-full text-[12px] font-bold">Kubernetes</span>
+<span class="px-3 py-1 bg-secondary-container/50 text-on-secondary-container rounded-full text-[12px] font-bold">PostgreSQL</span>
+<span class="px-3 py-1 bg-secondary-container/50 text-on-secondary-container rounded-full text-[12px] font-bold">Terraform</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Education -->
+<section>
+<h2 class="font-headline-sm text-headline-sm text-primary mb-6">Education</h2>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-xl bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">school</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary">M.Sc. in Distributed Systems</h4>
+<p class="text-secondary text-sm">Stanford University | 2016 — 2018</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">school</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary">B.Sc. in Computer Science</h4>
+<p class="text-secondary text-sm">MIT | 2012 — 2016</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Certifications -->
+<section>
+<h2 class="font-headline-sm text-headline-sm text-primary mb-6">Certifications</h2>
+<div class="grid grid-cols-1 gap-4">
+<div class="glass-card p-4 rounded-xl flex items-center justify-between group hover:border-primary transition-all">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary-container">verified</span>
+<span class="font-label-md text-label-md text-primary">AWS Solutions Architect</span>
+</div>
+<span class="material-symbols-outlined text-secondary opacity-0 group-hover:opacity-100 transition-opacity">open_in_new</span>
+</div>
+<div class="glass-card p-4 rounded-xl flex items-center justify-between group hover:border-primary transition-all">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary-container">verified</span>
+<span class="font-label-md text-label-md text-primary">Google Professional Cloud Dev</span>
+</div>
+<span class="material-symbols-outlined text-secondary opacity-0 group-hover:opacity-100 transition-opacity">open_in_new</span>
+</div>
+<div class="glass-card p-4 rounded-xl flex items-center justify-between group hover:border-primary transition-all">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary-container">verified</span>
+<span class="font-label-md text-label-md text-primary">CKAD Kubernetes Certified</span>
+</div>
+<span class="material-symbols-outlined text-secondary opacity-0 group-hover:opacity-100 transition-opacity">open_in_new</span>
+</div>
+</div>
+</section>
+</div>
+</div>
+<!-- Featured Achievement Card (Asymmetric Layout) -->
+<section class="mt-section-gap mb-section-gap">
+<div class="relative rounded-[2rem] overflow-hidden bg-primary text-on-primary p-10 md:p-20">
+<div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+<div>
+<span class="inline-block px-4 py-1 border border-on-primary/30 rounded-full text-xs font-bold tracking-widest uppercase mb-6">Key Achievement 2025</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md mb-6 leading-tight">Architected the World's Fastest Financial Micro-Messaging Protocol</h2>
+<p class="font-body-lg text-on-primary/80 mb-8">Developed a proprietary binary serialization format that reduced latency by 60% compared to standard Protobuf implementations, adopted by 4 Fortune 500 banks.</p>
+<div class="flex gap-8">
+<div>
+<div class="text-3xl font-bold mb-1">60%</div>
+<div class="text-xs uppercase tracking-tighter opacity-60">Latency Drop</div>
+</div>
+<div>
+<div class="text-3xl font-bold mb-1">$4M+</div>
+<div class="text-xs uppercase tracking-tighter opacity-60">Ops Savings</div>
+</div>
+</div>
+</div>
+<div class="hidden lg:block relative">
+<img alt="Data Visualization Architecture" class="rounded-2xl shadow-2xl transform rotate-3 hover:rotate-0 transition-transform duration-500" data-alt="A highly complex and clean digital dashboard showcasing real-time data flow and network nodes. The visual style is sophisticated SaaS aesthetic with deep blues and glowing cyan accents against a dark glass background. The lighting is soft and atmospheric, emphasizing precision and technological mastery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpL8Opuufank_zWJitu3bnjEOc12wMhzpeCuvUdbaK25xlHwEz0dXRBvNsPi7krXC0icZRMkAXj53KZhKyAtu2M0xkdUiFu6lWFd1Saw4ikuqueD1EEXU_5r6LH_XA_Vv26L5bARLTHk4iW_JDDNWnDTsesco0V_x0HmdZkEViZzz8jex_1UxJ7X3gz_l2-Jt9yQg3YqRKAl6MBVnXyn_E_oiRzlFouQS3LquBSLrufgY05GQaTy6xLyoZP3mNo2qjXKv8Oae0ArQ"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest py-section-gap border-t border-outline-variant/10">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-gutter">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-2xl">terminal</span>
+<span class="font-headline-sm text-headline-sm text-primary">LUMINOUS</span>
+</div>
+<nav class="flex flex-wrap justify-center gap-8">
+<a class="font-body-md text-body-md text-secondary hover:text-primary underline decoration-2 underline-offset-4 transition-opacity" href="#">Home</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary underline decoration-2 underline-offset-4 transition-opacity" href="#">About</a>
+<a class="font-body-md text-body-md text-primary font-bold transition-opacity" href="#">Resume</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary underline decoration-2 underline-offset-4 transition-opacity" href="#">Services</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary underline decoration-2 underline-offset-4 transition-opacity" href="#">Contact</a>
+</nav>
+<p class="font-body-md text-body-md text-secondary">© 2026 Luminous Engineering. All rights reserved.</p>
+</div>
+</footer>
+<script>
+        // Micro-interaction for skill bars on scroll
+        const observerOptions = {
+            threshold: 0.5
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.remove('w-0');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.h-full.bg-primary').forEach(bar => {
+            const width = bar.style.width;
+            bar.style.width = '0';
+            setTimeout(() => {
+                bar.style.transition = 'width 1.5s cubic-bezier(0.65, 0, 0.35, 1)';
+                bar.style.width = width;
+            }, 100);
+        });
+    </script>
+</body></html>

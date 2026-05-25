@@ -1,0 +1,14 @@
+{
+  "name": "portfolio-luminous",
+  "version": "1.0.0",
+  "description": "Luminous Engineering - Senior Software Engineer Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "build": "npx @tailwindcss/cli -i src/input.css -o assets/css/style.css --minify",
+    "watch": "npx @tailwindcss/cli -i src/input.css -o assets/css/style.css --watch"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.0.0",
+    "tailwindcss": "^4.0.0"
+  }
+}
